@@ -1,0 +1,103 @@
+/* Estilos gerais */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Arial", Helvetica, sans-serif;
+    font-style: italic;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Capa / Cabeçalho */
+#capa {
+    background: url("iStock-1300745916.jpg") center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #000;
+    height: 60vh;
+    padding: 20px;
+}
+
+#capa h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+#capa h2 {
+    font-size: 1.8rem;
+    max-width: 800px;
+}
+
+.saudeimg img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+/* Seção principal */
+.meio {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+    color: #3d84b3;
+}
+
+.meio h3 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.meio p {
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Vídeo */
+.video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.video iframe {
+    width: 80%;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    background-color: #3d84b3;
+    color: white;
+    padding: 20px 0;
+    font-size: 1rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    #capa h1 {
+        font-size: 2.5rem;
+    }
+
+    #capa h2 {
+        font-size: 1.2rem;
+    }
+
+    .meio h3 {
+        font-size: 1.8rem;
+    }
+
+    .meio p {
+        font-size: 1rem;
+    }
+}
+
